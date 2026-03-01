@@ -1,0 +1,1 @@
+//write a calculator with switch case
